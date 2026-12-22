@@ -9,17 +9,14 @@ export default defineNuxtConfig({
   app: {
     head: {
       title: 'Liquid Cats',
-      bodyAttrs: {
-        class: 'bg-gray-100 dark:bg-gray-800',
+      meta: [
+        { name: 'description', content: 'Projects by Ilya Shabanov: GitOps for Docker Swarm, cryptocurrency services, Go libraries, a dev container and planning poker.' }
+      ],
+      charset: 'utf-8',
+      viewport: 'width=device-width, initial-scale=1',
+      htmlAttrs: {
+        lang: 'en'
       }
-    },
-    meta: [
-      { name: 'description', content: 'Ilya Shabanov\'s projects place and docs.' }
-    ],
-    charset: 'utf-8',
-    viewport: 'width=device-width, initial-scale=1, maximum-scale=1',
-    htmlAttrs: {
-      lang: 'en'
     }
   },
   vite: {
